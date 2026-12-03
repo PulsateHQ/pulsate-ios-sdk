@@ -1173,12 +1173,20 @@ SWIFT_CLASS("_TtC10PULPulsate17PULPulsateManager")
 - (BOOL)isLocationEnabled SWIFT_WARN_UNUSED_RESULT;
 - (void)setBuildEnvironmentWithIsDebug:(BOOL)enabled;
 /// Enables or Disables In-App Notifications. Default - YES.
+/// Enabling while no in-app is held back does what <code>showLastInAppNotification(true)</code> does with
+/// nothing held back. Enabling while one is held back does not show it; call
+/// <code>showLastInAppNotification(true)</code> for that.
 - (void)enableInAppNotification:(BOOL)enabled;
 - (BOOL)isInAppNotificationEnabled SWIFT_WARN_UNUSED_RESULT;
 - (void)setSmallInAppNotificationDuration:(NSInteger)seconds;
 - (NSInteger)getSmallInAppNotificationDuration SWIFT_WARN_UNUSED_RESULT;
-/// Shows the last in app notification. In App Notification need to be enabled.
-/// To enable in app notifications use enableInAppNotification(BOOL).
+/// Shows the last in app notification that was held back. Without <code>forceShow</code>, In App
+/// Notification need to be enabled. To enable in app notifications use enableInAppNotification(BOOL).
+/// With <code>forceShow</code> and nothing held back, an in-app already on its way is shown even if
+/// in-app notifications are disabled by then: one waiting to be shown, or queued behind the
+/// Feed or another in-app that will release it. With none, the next in-app to arrive within 30
+/// seconds is shown instead. One in-app uses the force up, a later call restarts the wait, and
+/// logging out or the app entering the background cancels it.
 - (void)showLastInAppNotification:(BOOL)forceShow;
 /// Set if user is authorized or not. The default is YES.
 - (void)setUserAuthorized:(BOOL)authorized;
@@ -3007,12 +3015,20 @@ SWIFT_CLASS("_TtC10PULPulsate17PULPulsateManager")
 - (BOOL)isLocationEnabled SWIFT_WARN_UNUSED_RESULT;
 - (void)setBuildEnvironmentWithIsDebug:(BOOL)enabled;
 /// Enables or Disables In-App Notifications. Default - YES.
+/// Enabling while no in-app is held back does what <code>showLastInAppNotification(true)</code> does with
+/// nothing held back. Enabling while one is held back does not show it; call
+/// <code>showLastInAppNotification(true)</code> for that.
 - (void)enableInAppNotification:(BOOL)enabled;
 - (BOOL)isInAppNotificationEnabled SWIFT_WARN_UNUSED_RESULT;
 - (void)setSmallInAppNotificationDuration:(NSInteger)seconds;
 - (NSInteger)getSmallInAppNotificationDuration SWIFT_WARN_UNUSED_RESULT;
-/// Shows the last in app notification. In App Notification need to be enabled.
-/// To enable in app notifications use enableInAppNotification(BOOL).
+/// Shows the last in app notification that was held back. Without <code>forceShow</code>, In App
+/// Notification need to be enabled. To enable in app notifications use enableInAppNotification(BOOL).
+/// With <code>forceShow</code> and nothing held back, an in-app already on its way is shown even if
+/// in-app notifications are disabled by then: one waiting to be shown, or queued behind the
+/// Feed or another in-app that will release it. With none, the next in-app to arrive within 30
+/// seconds is shown instead. One in-app uses the force up, a later call restarts the wait, and
+/// logging out or the app entering the background cancels it.
 - (void)showLastInAppNotification:(BOOL)forceShow;
 /// Set if user is authorized or not. The default is YES.
 - (void)setUserAuthorized:(BOOL)authorized;

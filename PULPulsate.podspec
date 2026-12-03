@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name        = 'PULPulsate'
-  s.version     = '4.11.0'
+  s.version     = '4.12.0'
   s.summary     = 'Pulsate SDK'
   s.description = 'Pulsate SDK for iOS - Mobile engagement platform for push notifications, in-app messaging, and location-based marketing.'
 

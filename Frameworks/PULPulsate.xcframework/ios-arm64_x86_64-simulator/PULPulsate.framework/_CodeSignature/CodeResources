@@ -18,7 +18,7 @@
 		</data>
 		<key>Headers/PULPulsate-Swift.h</key>
 		<data>
-		nBreQXTeA/iXrSbnF2PFg2ky7dI=
+		+KXTFA07OmKJi2oXwp/RK0qR1Os=
 		</data>
 		<key>Headers/PULPulsate.h</key>
 		<data>
@@ -26,11 +26,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		cprfjPY7jyrilmJ0muxScHT9y0E=
+		g8hZbSQBzGmVRP7rHNHdQALuMZg=
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		WTef4gcjvQ7H6rCmBD8gWyOSR7Q=
+		0VyyNjf24VMm7f0B5tNWkCFFeLk=
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		T44E4eSpXaO/as7zeYkN/kVLRso=
+		32xcXz1PxreKdBkI5avzPphgCa0=
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		c0h8bXCpZw4ZNXMST3lF4e0lIQ0=
+		3uuX45XDQWcuTUxOohLNZPcSBGo=
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		WTef4gcjvQ7H6rCmBD8gWyOSR7Q=
+		0VyyNjf24VMm7f0B5tNWkCFFeLk=
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		H9/Uf30HDMKz1p2Uti2NOu2fQAo=
+		vY78V/ESuhprFo4GYZLhXnmnZeE=
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>Modules/PULPulsate.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		awkiwtfSG6JDsPUOaOiOYCagEqo=
+		WzovSodAiy/CeJcQAyVxO8sOnhM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -650,7 +650,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0dBF0SP4d0rCBsTO5p4ZSG0arfK2LEfH14dPRQplgrg=
+			hVHSSHOu4cN5q0jUzYth/uZp2YmGVUw8iLzoS0k+POE=
 			</data>
 		</dict>
 		<key>Headers/PULPulsate.h</key>
@@ -664,7 +664,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NGGml7VltfAftu2ZqAD5/wYFW47b3VQR1uxpnfAx76g=
+			LE0Hja+0BfupIdoQYUfJvofC0nx4Bx9W/T4G0tJwH64=
 			</data>
 		</dict>
 		<key>Modules/PULPulsate.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -678,7 +678,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vRMFoVZnlo7dI8fENNisfgk2+9XYmehm5kPsAJ3hCHM=
+			KlywCsBVUUack+0r+xC3vZugBKPTgIoS69cHIve2IiQ=
 			</data>
 		</dict>
 		<key>Modules/PULPulsate.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -692,14 +692,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pikNggv90vSeN/RKCRxlBbOxOmxVnq3ODmXnXEN4URw=
+			6alh/Wx4kNIWisI4FOzl4SWmak9P+oaHiSY63xub05w=
 			</data>
 		</dict>
 		<key>Modules/PULPulsate.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NGGml7VltfAftu2ZqAD5/wYFW47b3VQR1uxpnfAx76g=
+			LE0Hja+0BfupIdoQYUfJvofC0nx4Bx9W/T4G0tJwH64=
 			</data>
 		</dict>
 		<key>Modules/PULPulsate.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -713,7 +713,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZDKVi+8yCeC8+xxHuV+luIy3I2LNXeMIiV+WcX2sakQ=
+			GYZwJ7Yk/q7pMp63/gNXDR09KNkjbzDAKKCno5VIV60=
 			</data>
 		</dict>
 		<key>Modules/PULPulsate.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -727,7 +727,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nYt/kJSHcMBgIjZjEoAGCNsSlAJJ1P+z9rsqqqbP3Yw=
+			tT9dqfn7hgnEekDBIlPdKh0xFWw1yyyQ31zzHkvNUMc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
